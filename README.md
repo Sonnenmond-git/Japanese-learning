@@ -20,7 +20,3 @@ Japanese-learning/
 | [003](Chinese/003.md) | Conversation Reactions |
 | [004](Chinese/004.md) | Feelings & Emotions |
 | [005](Chinese/005.md) | Personality & Character |
-
-## License
-This project is licensed under the
-[Creative Commons Attribution 4.0 International License](LICENSE).
