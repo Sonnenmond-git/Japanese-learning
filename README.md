@@ -4,11 +4,11 @@
 Japanese-learning/
 ├── README.md
 └── Chinese/
-    ├── 001.md  Greetings
-    ├── 002.md  Farewells & Basic Responses
-    ├── 003.md  Conversation Reactions
-    ├── 004.md  Feelings & Emotions
-    └── 005.md  Personality & Character
+    ├── 001.md
+    ├── 002.md
+    ├── 003.md
+    ├── 004.md
+    └── 005.md
 ```
 
 ## Learning Materials
