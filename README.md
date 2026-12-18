@@ -17,10 +17,11 @@ Japanese-learning/
 
 | File | Topic |
 |---|---|
-| [001](Chinese/001.md) | Numbers (0–100) |
-| [002](Chinese/002.md) | Days, Months, Seasons & Directions |
-| [003](Chinese/003.md) | Greetings |
-| [004](Chinese/004.md) | Farewells & Basic Responses |
-| [005](Chinese/005.md) | Conversation Reactions |
-| [006](Chinese/006.md) | Feelings & Emotions |
-| [007](Chinese/007.md) | Personality & Character |
+| [001](Chinese/001.md) |Numbers(0–100)|
+| [002](Chinese/002.md) |Colors|
+| [003](Chinese/003.md) |Days, Months, Seasons & Directions|
+| [004](Chinese/004.md) |Greetings|
+| [005](Chinese/005.md) |Farewells & Basic Responses|
+| [006](Chinese/006.md) |Conversation Reactions|
+| [007](Chinese/007.md) |Feelings & Emotions|
+| [008](Chinese/008.md) |Personality & Character|
