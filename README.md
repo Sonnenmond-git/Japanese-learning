@@ -18,9 +18,9 @@ Japanese-learning/
 | File | Topic |
 |---|---|
 | [001](Chinese/001.md) | Numbers (0–100) |
-| [002](Chinese/002.md) | Greetings |
-| [003](Chinese/003.md) | Farewells & Basic Responses |
-| [004](Chinese/004.md) | Conversation Reactions |
-| [005](Chinese/005.md) | Feelings & Emotions |
-| [006](Chinese/006.md) | Personality & Character |
-| [007](Chinese/007.md) | Days, Months & Seasons |
+| [002](Chinese/002.md) | Days, Months & Seasons |
+| [003](Chinese/003.md) | Greetings |
+| [004](Chinese/004.md) | Farewells & Basic Responses |
+| [005](Chinese/005.md) | Conversation Reactions |
+| [006](Chinese/006.md) | Feelings & Emotions |
+| [007](Chinese/007.md) | Personality & Character |
