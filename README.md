@@ -17,8 +17,6 @@ Japanese-learning/
 
 ## Learning Materials
 
-## Learning Materials
-
 ### Chinese (Phrases & Conversation)
 
 | File | Topic |
