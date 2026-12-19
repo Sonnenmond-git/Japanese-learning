@@ -21,7 +21,7 @@ learning/
 # English
 | File | Topic |
 |---|---|
-| [001](English/001.md) |名詞 - Nouns|
+| [001](English/001.md) |Nouns|
 
 
 # Chinese
