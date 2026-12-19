@@ -1,7 +1,7 @@
 ## Contents
 
 ```text
-Japanese-learning/
+learning/
 ├── README.md
 └── Chinese/
     ├── 001.md
